@@ -1,8 +1,17 @@
+Planned features:
+
 * message relay (from publisher queues to subscriber queues)
 * subscriber backends
-** redis
-** sidekiq
-** activejob
-** goworker
+  * redis
+  * sidekiq
 * client libraries (publish only)
-** php
+  * php
+
+Desired features:
+
+* subscriber backends
+  * activejob
+  * goworker (separate repo
+* client libraries (publish only)
+  * golang
+* redis cluster support
