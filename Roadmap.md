@@ -1,6 +1,6 @@
 Planned features:
 
-* message relay (from publisher queues to subscriber queues)
+* message broker (forward events from publisher queue to all subscriber queues)
 * subscriber backends
   * redis
   * sidekiq
