@@ -5,13 +5,13 @@ Planned features:
   * redis
   * sidekiq
 * client libraries (publish only)
-  * php
+  * php (separate repo)
 
 Desired features:
 
 * subscriber backends
   * activejob
-  * goworker (separate repo
+  * goworker (separate repo)
 * client libraries (publish only)
   * golang
 * redis cluster support
